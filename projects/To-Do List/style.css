@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0d0d0d; /* Deep black */
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  background: linear-gradient(145deg, #1a1a1a, #222);
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.3); /* pink glow */
+  padding: 1.5rem;
+  border: 2px solid #444;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.2rem;
+  color: #ff69b4; /* hot pink */
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background-color: #8a2be2; /* blue violet */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #7b1fa2; /* deeper purple */
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #444;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #aaaaaa;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  background-color: #2196f3; /* blue */
+  font-size: 14px;
+}
+
+.actions button:hover {
+  background-color: #1e88e5;
+}
+
+.filter-section {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 5px 10px;
+  background-color: #333;
+  border: 1px solid #555;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.filter-btn.active {
+  background-color: #ff69b4; /* hot pink */
+  color: white;
+  border-color: #ff69b4;
+}
+
+small {
+  font-size: 0.75rem;
+  margin-top: 4px;
+  display: inline-block;
+}
